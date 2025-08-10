@@ -49,6 +49,9 @@ function currency() {
                     <option>JPY</option>
                     <option>RUB</option>
                     <option>GBP</option>
+                    <option>CHF</option>
+                    <option>CAD</option>
+
                 </select>
                 <FaArrowAltCircleRight style={{ fontSize: '25px', marginRight: '5px' }} />
 
@@ -60,6 +63,9 @@ function currency() {
                     <option>JPY</option>
                     <option>RUB</option>
                     <option>GBP</option>
+                    <option>CHF</option>
+                    <option>CAD</option>
+
                 </select>
                 <input value={result} onChange={(e) => setResult(e.target.value)}
                     type="number" className='result' /></div>
